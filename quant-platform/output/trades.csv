@@ -2118,3 +2118,4 @@ timestamp_utc,bot,symbol,side,notional_usd,est_price,status,order_id,reject_reas
 2026-12-03T16:53:52+00:00,Python,ROST,buy,6916.59,207.65499877929688,submitted,16610e70-c34d-470f-aab3-81b0adac41da,,95226.71,42711.97,rebalance to target weight 7.3%,rule-based rebalance toward optimizer targets
 2026-12-03T16:53:52+00:00,Python,VLO,buy,5676.09,357.9800109863281,submitted,b4dee01e-e2f1-4f4c-aea6-1291f18bd2c3,,95226.71,42711.97,rebalance to target weight 6.0%,rule-based rebalance toward optimizer targets
 2026-12-03T16:53:52+00:00,Python,WST,buy,6183.37,362.760009765625,submitted,6f957c17-5024-4153-8b8f-724fd043fba7,,95226.71,42711.97,rebalance to target weight 6.5%,rule-based rebalance toward optimizer targets
+2026-12-03T18:59:17+00:00,Python,DXCM,sell,3629.95,61.94243278841158,submitted,345eb517-9ee0-4f9a-be47-494d811f0d74,,95194.61,-69.63,rule: single-name stop-out — -15.0% today breached the -15% intraday stop,midday risk check
