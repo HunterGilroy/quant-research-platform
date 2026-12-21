@@ -218,3 +218,4 @@ timestamp_utc,bot,woken_by,equity,cash,open_positions,trades_proposed,trades_exe
 2026-12-17T21:25:18+00:00,Python,risk_check,92809.68,-19.65,BRK.B:37.82|CZR:435.06|DUK:296.29|MKTX:128.07,0,0,midday defensive check: all clear,no position breached the intraday stop; defense-only check adds no risk
 2026-12-18T19:17:06+00:00,Python,scheduled_rebalance,93073.22,-21.81,BRK.B:37.82|CZR:435.06|DUK:296.29|MKTX:128.07,9,9,rebalance to 7 targets,
 2026-12-18T21:15:46+00:00,Python,risk_check,93208.78,12698.09,CF:31.76|CVX:55.25|CZR:124.26|ED:136.27|FE:514.40|MKTX:128.07|XOM:14.36,0,0,midday defensive check: all clear,no position breached the intraday stop; defense-only check adds no risk
+2026-12-21T22:14:55+00:00,Python,scheduled_rebalance,93960.02,12696.67,CF:31.76|CVX:55.25|CZR:124.26|ED:136.27|FE:514.40|MKTX:128.07|XOM:14.36,8,7,rebalance to 4 targets,
