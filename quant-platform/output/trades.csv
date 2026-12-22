@@ -2330,3 +2330,7 @@ timestamp_utc,bot,symbol,side,notional_usd,est_price,status,order_id,reject_reas
 2026-12-21T22:14:54+00:00,Python,CZR,buy,13470.55,29.5,submitted,6a4b8eab-99f1-4a5d-b622-c785a391881f,,93960.02,12696.67,rebalance to target weight 18.2%,rule-based rebalance toward optimizer targets
 2026-12-21T22:14:55+00:00,Python,L,buy,16001.57,103.91999816894531,submitted,c6e2cf2a-fd69-4177-b3ac-4e2958e56a2e,,93960.02,12696.67,rebalance to target weight 17.0%,rule-based rebalance toward optimizer targets
 2026-12-21T22:14:55+00:00,Python,MKTX,buy,10353.72,167.1199951171875,rejected_by_broker,,"{""code"":40010001,""message"":""asset MKTX is not active""}",93960.02,12696.67,rebalance to target weight 33.8%,
+2026-12-22T20:33:50+00:00,Python,MKTX,sell,21380.67,166.94,rejected_by_broker,,"{""code"":40010001,""message"":""asset MKTX is not active""}",93707.37,39090.84,exit: no longer in target portfolio,
+2026-12-22T20:33:50+00:00,Python,CZR,buy,8655.63,29.424999237060547,submitted,aebbbd4a-285f-4feb-a867-a3e3c99f3215,,93707.37,39090.84,rebalance to target weight 27.5%,rule-based rebalance toward optimizer targets
+2026-12-22T20:33:50+00:00,Python,FE,buy,33800.96,45.03120040893555,submitted,d3ea0851-cabb-44c0-8a19-cff396f1a41c,,93707.37,39090.84,rebalance to target weight 53.3%,rule-based rebalance toward optimizer targets
+2026-12-22T20:33:51+00:00,Python,L,buy,18041.14,105.0199966430664,submitted,b978f7e5-efeb-4968-b629-635aa0cff35a,,93707.37,39090.84,rebalance to target weight 19.3%,rule-based rebalance toward optimizer targets
